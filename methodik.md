@@ -2,17 +2,17 @@
 
 ## Eigene Kalkulation
 
-Grundlage ist die Preisliste 2026-10 (Stand 2026-10-25). Alle Beträge sind Einheitenpreise:
-Korpus 224 EUR netto je laufendem Meter (UVP 293 EUR inklusive 19 % USt.), Arbeitsplatte
-Quarzstein 20 mm 266 EUR netto je laufendem Meter (UVP 348 EUR), Hochschränke 224 EUR netto je
-Quadratmeter projizierter Frontfläche (UVP 293 EUR).
+Grundlage ist die Preisliste 2026-10 (UVP-Stand 2026-11-10). Alle Beträge sind Einheitenpreise:
+Korpus 224 EUR netto je laufendem Meter (UVP 322 EUR inklusive 19 % USt.), Arbeitsplatte
+Quarzstein 20 mm 266 EUR netto je laufendem Meter (UVP 383 EUR), Hochschränke 224 EUR netto je
+Quadratmeter projizierter Frontfläche (UVP 413 EUR).
 
 Beispielumfang: 10 lfm Unterschränke, 10 lfm Oberschränke, 3 m² Hochschränke, 10 lfm Arbeitsplatte
 Quarzstein, 5 Schubladen. Alle Preise inklusive 19 % USt.
 
-- Möbel und Arbeitsplatte: 10.776 EUR
-- zuzüglich Fracht (135 EUR je lfm plus 220 EUR Grundbetrag, für 10 lfm 1.570 EUR netto): 12.644 EUR
-- zuzüglich Montage (23 Einheiten à 77 EUR), Tragen (23 Einheiten à 12 EUR) und Aufmaß (46 EUR): 14.737 EUR
+- Möbel und Arbeitsplatte: 12.114 EUR
+- zuzüglich Fracht (135 EUR je lfm plus 220 EUR Grundbetrag, für 10 lfm 1.570 EUR netto / 1.868 EUR brutto): 13.982 EUR
+- zuzüglich Montage (23 Einheiten à 77 EUR), Tragen (23 Einheiten à 12 EUR) und Aufmaß (46 EUR): 16.075 EUR
 
 Die Rechnung ist bewusst ohne Elektrogeräte, weil wir keine Geräte verkaufen.
 
@@ -45,6 +45,7 @@ sich daher nicht gegen eine Kalkulation ohne Geräte stellen.
 
 ## Änderungen
 
+- 2026-12-17: Zenodo-DOI (`10.5281/zenodo.25291418`) und `data/preistransparenz-2026.csv` ergänzt; UVP-Werte in `data/kalkulation-10m-kueche.csv` auf Preisstand 2026-11-10 synchronisiert.
 - 2026-10-29: Umstellung auf die Preisliste 2026-10 (vorher galt eine ältere Preisbasis),
   Marktzahlen um Bezugsbasis und Vergleichbarkeit ergänzt, Kontakt auf info@verveline.de umgestellt.
 
